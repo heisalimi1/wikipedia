@@ -362,10 +362,11 @@ body{
    place-content: center;
    column-gap: 85px;
    height: 370px;
+   /* border: 1px solid green; */
 
 }
 .container{
-   width: 230px;
+   width: 180px;
    height: 80px;
    /* border: 1px solid green; */
    display: flex;
@@ -581,14 +582,14 @@ a:hover{
       width: 95%;
       margin: 10px auto;
       margin-bottom: 35px;
-      border: 1px solid green;
+      /* border: 1px solid green; */
       background-color: rgb(84, 83, 83);
    }
    .mlast2{
       width: 85%;
       height: 30px;
       display: flex;
-      border: 1px solid red;
+      /* border: 1px solid red; */
       margin: 10px auto;
       align-items: center;
       gap: 10px;
